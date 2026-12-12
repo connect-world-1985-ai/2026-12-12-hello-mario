@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello Mario</title>
+  <meta name="description" content="A small playable side-scrolling platformer. Run, jump, collect coins, and reach the flag.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%232d4ecf' width='16' height='16'/%3E%3Crect fill='%23ef3b3b' width='16' height='7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <header class="title-block">
+      <h1>Hello Mario</h1>
+      <p class="tagline">Run to the flag. Jump the gaps. Pocket every coin.</p>
+    </header>
+
+    <div id="stage">
+      <canvas id="game" width="480" height="270" tabindex="0" autofocus aria-label="Hello Mario game"></canvas>
+      <div id="overlay" role="dialog" aria-live="polite" aria-modal="true">
+        <div class="panel" id="panel">
+          <h2 id="overlay-title">You win</h2>
+          <p id="overlay-detail"></p>
+          <p id="overlay-score"></p>
+          <button id="overlay-restart" type="button">Play again</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="restart" type="button">Restart</button>
+      <p class="controls">
+        Move <kbd>←</kbd><kbd>→</kbd> or <kbd>A</kbd><kbd>D</kbd>
+        · Jump <kbd>Space</kbd> <kbd>↑</kbd> <kbd>W</kbd>
+        · Restart <kbd>R</kbd>
+      </p>
+    </div>
+  </main>
+  <script src="js/game.js"></script>
+</body>
+</html>

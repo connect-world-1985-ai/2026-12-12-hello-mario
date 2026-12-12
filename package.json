@@ -1,0 +1,11 @@
+{
+  "name": "hello-mario",
+  "private": true,
+  "description": "Static browser platformer. No build step is required to play.",
+  "scripts": {
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.1"
+  }
+}
